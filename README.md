@@ -14,6 +14,14 @@ LOAD x
 PRINT        →  8
 ```
 
+## Integrantes
+
+| Nome | GitHub |
+|------|--------|
+| Mateus Martins Parreiras | [@marvnnn](https://github.com/marvnnn) |
+| *(a definir)* | — |
+| *(a definir)* | — |
+
 ## Status
 
 | Parte | Descrição | Situação |
